@@ -1,4 +1,4 @@
-1. Clearing the PRAM
+**Clearing the PRAM**
 
 * Symptoms: Boot issues, such as slow to start or halted startup.
 
@@ -6,13 +6,14 @@
 
 * Solution: Power off your computer. Then power the device on while simultaneously holding down the [command]+[option]+[P]+[R] keys. You should hear the Apple chime before the computer reboots. Continue holding the keys down until you hear the second Apple chime to clear the PRAM.
 
-2. Clearing the SMC (System Management Controller)
+**Clearing the SMC (System Management Controller)**
 
 * Laptops: Using the built-in keyboard, press Shift-Control-Option on the left side of the keyboard, then press the power button at the same time.
 
 * Desktops: Shut down the machine, unplug the power cable, wait 15 seconds then plug in and turn on.
 
-Indicators that your SMC may need to be reset: 
+**Indicators that your SMC may need to be reset: **
+
 * The computer fans run at high speed, though the computer is not experiencing heavy usage and is properly ventilated.
 * The keyboard backlight behaves incorrectly on Mac computers that have this feature.
 * The status indicator light (SIL) behaves incorrectly on Mac computers that have this feature.
