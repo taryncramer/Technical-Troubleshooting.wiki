@@ -1,4 +1,4 @@
-1. Setting the Firmware Password
+**Setting the Firmware Password**
 
 * Symptoms: Apple's firmware (or BIOS) is the basic set of instructions used by a computer at the lowest level of function. All devices use a form of firmware to handle the input and output of the system. Depending on the device, sometimes the firmware may be easier or harder to configure. However, these settings should always be protected from unauthorized tampering.
 
