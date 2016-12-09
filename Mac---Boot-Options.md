@@ -1,4 +1,4 @@
-1. Disable Boot Extensions
+**Disable Boot Extensions**
 
 * Symptoms: Apple computer does not boot or start up to the desktop.
 
@@ -6,7 +6,7 @@
 
 * Solution: Power on or restart the computer while holding down the [shift] key. Continue to hold down the key to disable extensions and login items from loading during the boot process. From a desktop with extensions disabled, "safe mode" will allow the end user to remove the offending app and boot normally.
 
-2. Determining Bootable Devices
+**Determining Bootable Devices**
 
 * Symptoms: Can't boot the computer using external media or an optical drive.
 
@@ -14,7 +14,7 @@
 
 * Solution: Power on or reboot the computer while holding down the [option] key. The boot process will halt and bring up the menu selection that lists all the bootable devices connected to that computer. Highlighting the desired device and pressing the [enter] key will redirect the boot process to that device.
 
-3. Accessing the Recovery Partition
+**Accessing the Recovery Partition**
 
 * Symptoms: Computer does not boot consistently or OS X may need to be reinstalled — or perhaps the hard drive is unresponsive and Disk Utility needs to be run.
 
@@ -24,7 +24,7 @@
 
 * Note: In the event that the Recovery partition was not created or is not available, newer Apple computers may be able to use OS X Internet Recovery to boot their Macs from Apple's servers over the internet to perform the same tasks available as if booting from a local partition.
 
-4. Target Disk Mode
+**Target Disk Mode**
 
 * Symptoms: Data from a previous Apple computer needs to be transferred to a new model.
 
@@ -32,7 +32,7 @@
 
 * Solution: Using a FireWire or Thunderbolt cable, connect one end to the Mac that needs to have data recovered (Mac A) and the other end to the Mac that will be used to store the recovered data (Mac B). Power on Mac A while holding down the letter [T]. The boot process will initiate Target Disk Mode and will load the contents of the hard drive as an external drive on Mac B. From there, simply copy the files to be recovered on Mac B. Target Disk Mode also allows you to see if you can access another computer's HDD. This is particularly helpful if you need to check a potentially failed HDD.
 
-5. Network Boot
+**Network Boot**
 
 * Symptoms: Apple computer will not boot or needs to load a network-based image.
 
@@ -40,7 +40,7 @@
 
 * Solution: Power on or reboot the computer while holding down the letter [N]. The boot process will initiate a network boot and seek out any Macs running OS X Server or any Mac that's running a network-based cloning application or service that's broadcasting.
 
-6. Verbose Mode
+**Verbose Mode**
 
 * Symptoms: Apple computer will not boot completely or experiences unknown issues delaying boot.
 
